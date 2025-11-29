@@ -3,3 +3,4 @@ B: master에서 내용 추가
 X: hotfix 첫 수정
 Y: hotfix 두 번째 수정
 E: feature 첫 기능 추가
+F: feature 두 번째 기능 추가
